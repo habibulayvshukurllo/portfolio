@@ -5,6 +5,7 @@ import XizmatlarSection from './components/XizmatlarSection'
 import Footer from './components/Footer'
 import LoyihalarSection from './components/LoyihalarSection'
 import ReviewsSection from './components/ReviewsSection'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 
 
 
@@ -18,6 +19,7 @@ function App() {
       <LoyihalarSection />
       <ReviewsSection />
       <Footer />
+      <SpeedInsights />
     </div>
   )
 }
